@@ -9,7 +9,6 @@
 import os
 import subprocess
 import sys
-import tarfile
 from typing import Tuple
 from pydub import AudioSegment
 
@@ -36,9 +35,9 @@ def isResultDirEmpty() -> None:
                 if os.path.isfile(file_path):
                     try:
                         os.remove(file_path)
-                        print(f"Файл {file_path} успешно удален")
+                        print(f"Файл {file_path} deleted")
                     except Exception as e:
-                        print(f"Ошибка при удалении {file_path}: {e}")
+                        print(f"Failed to delete {file_path}: {e}")
 
 def choose_file() -> Tuple[str, str]:
     os.system('cls' if os.name == 'nt' else 'clear')
